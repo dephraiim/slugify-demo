@@ -2,6 +2,7 @@ import { slugify } from "./slugify.mjs";
 
 const cases = [
   ["Hello World", "hello-world"],
+  ["hello_world", "hello-world"],
   ["Pi  Factory!", "pi-factory"],
   ["a b", "a-b"],
 ];
